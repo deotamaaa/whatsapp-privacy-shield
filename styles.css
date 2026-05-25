@@ -1,0 +1,25 @@
+
+:root{
+  --wps-preview-blur:8px;
+  --wps-chat-blur:8px;
+  --wps-speed:80ms;
+}
+
+.wps-preview-blur{
+  filter: blur(var(--wps-preview-blur)) !important;
+}
+
+.wps-chat-blur{
+  filter: blur(var(--wps-chat-blur)) !important;
+}
+
+.wps-hover{
+  transition: filter var(--wps-speed) ease;
+  will-change: filter;
+  transform: translateZ(0);
+  backface-visibility:hidden;
+}
+
+.wps-hover:hover{
+  filter: blur(0px) !important;
+}
